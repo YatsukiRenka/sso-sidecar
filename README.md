@@ -498,3 +498,5 @@ This project is a reverse proxy that users reach over a network, so it uses
 AGPL-3.0 rather than GPL-3.0: anyone who modifies it and offers it to users as
 a network service must make the corresponding source available to those users,
 even if they never distribute a binary. SillyTavern itself is also AGPL-3.0.
+
+The [request to Anthropic](ANTHROPIC.md) is voluntary and leaves the license terms unchanged.

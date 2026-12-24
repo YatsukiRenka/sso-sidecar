@@ -454,3 +454,5 @@ python -m py_compile app.py
 本项目是一个用户通过网络访问的反向代理，因此选用 AGPL-3.0 而非 GPL-3.0：
 任何人修改本项目并将其作为网络服务提供给用户，即使从不分发二进制，也必须向
 这些用户提供对应的完整源码。SillyTavern 本身同为 AGPL-3.0。
+
+另见[致 Anthropic 的声明](ANTHROPIC.md)。该声明不改变现有许可条款。
